@@ -28,6 +28,9 @@ def mine(groups, skip=None, top=300):
     H, A, Nh, Na, Mo, To = {}, {}, Counter(), Counter(), defaultdict(set), defaultdict(set)
     J = [(t, '人', y, '') for y, (pool, prs) in groups.items() for t in pool + [h for h, _, _ in prs]] + [(t, m, (y, i), h + '\n' + c) for y, (_, prs) in groups.items() for i, (h, c, a) in enumerate(prs) for m, t in a.items() if not (skip and skip in m)]
     fill([x for a in J for x in (a[0], a[3]) if x]); G = [(GR[t] - GR[c] if c else GR[t], han(t), k, i) for t, k, i, c in J]
+    return pick(G, groups, top)
+def pick(G, groups, top):
+    H, A, Nh, Na, Mo, To = {}, {}, Counter(), Counter(), defaultdict(set), defaultdict(set)
     for y in groups: H[y], A[y] = Counter(), Counter()
     for g, n, k, i in G:
         if k == '人': H[i].update(g); Nh[i] += n
@@ -46,7 +49,7 @@ def mine(groups, skip=None, top=300):
         if not den: continue
         lr, z = num / den, num / math.sqrt(den); main = list(groups)[-1]
         if lr >= math.log(1.8) and z >= 3 and up.get(main, 0) >= 1.6 and A[main][w] >= 4 and min(up.values()) >= .8: o.append((w, round(math.exp(lr), 1), sum(A[y][w] for y in groups), sum(H[y][w] for y in groups), len(Mo[w]), round(z, 1), up))
-    o.sort(key=lambda x: -x[5]); keep = []
+    o.sort(key=lambda x: (-x[5], x[0])); keep = []
     for x in o:      # 长短语和它的一部分只留更强的那个
         if not any((x[0] in y[0] or y[0] in x[0]) and abs(x[2] - y[2]) <= .35 * max(x[2], y[2]) for y in keep): keep.append(x)
     return keep[:top]

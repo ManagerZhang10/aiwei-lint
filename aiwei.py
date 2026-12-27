@@ -23,13 +23,13 @@ def lex(s):
 def pct(v, q): return round(100 * bisect_right(q, v) / len(q))
 def score(raw):
     s = '\n'.join(body(clean(raw))); f = feats(raw); f['AI高频词'] = lex(s); m = D['模型']
-    return m['截距'] + sum(w * max(-4, min(4, (min(f[k], 60) - a) / d)) for k, w, a, d in zip(m['特征'], m['权重'], m['均值'], m['标准差'])), f, s
+    return m['截距'] + sum(w * max(lo, min(4, (min(f[k], 60) - a) / d)) for k, w, a, d, lo in zip(m['特征'], m['权重'], m['均值'], m['标准差'], m.get('下限', [-4] * 99))), f, s
 def scan(raw):
     z, f, s = score(raw); m = D['模型']
     out = {'字数': han(s), 'AI味': pct(z, D['真人分数']), '像AI稿': pct(z, D['AI分数']), '原始分': round(z, 2), '指标': [], '句子': []}
     for k, w in zip(m['特征'], m['权重']):
         q = D['真人分布'].get(k)
-        if not q or abs(w) < .05 or k not in TIP: continue
+        if not q or abs(w) < .05 or k not in TIP or k.startswith('词_'): continue
         p = pct(f[k], q); p = p if w > 0 else 100 - p
         if p >= 90 and (w < 0 or f[k] > 0): out['指标'].append({'项': k, '你': round(f[k], 2), '真人中位': round(q[len(q) // 2], 2), 'AI中位': D['AI中位'][k], '比真人偏': p, '改法': TIP.get(k, '')})
     out['指标'].sort(key=lambda x: -x['比真人偏'])

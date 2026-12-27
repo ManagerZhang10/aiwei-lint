@@ -5,7 +5,7 @@ from pathlib import Path
 R = Path(__file__).resolve().parent.parent; sys.path[:0] = [str(R), str(R / 'build')]
 from aiwei import D, pct, score; from bench import auc; from robust import parts
 def rows():
-    seen = set(); half = {json.loads(l)['id'] for l in open(R / '_local/raw/gov_train.jsonl')} if '--半' in sys.argv else set()      # --半：只考挑特征时没用过的那一半
+    T = [json.loads(l) for l in open(R / '_local/raw/gov_train.jsonl')] if '--半' in sys.argv else []; half = {x['id'] for x in T}; seen = {x['text'][:200] for x in T}      # --半：只考没进过训练、也没用来挑特征的那一半
     for f in sorted((R / '_local/raw/gov').glob('*.jsonl')):      # 都没进训练
         for x in map(json.loads, f.open()):
             if '马化腾' in x['title'] or x['id'] in half or x['text'][:200] in seen: continue      # 繁体转载、重复稿
