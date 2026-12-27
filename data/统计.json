@@ -1,0 +1,885 @@
+{
+ "篇数": {
+  "y2026/deepseek/deepseek-v4.1-flash-1214": 48,
+  "y2026/moonshotai/kimi-k3.2-flash": 24,
+  "y2026/google/gemini-3.8-flash": 16,
+  "y2026/openai/gpt-6.2-sol": 9,
+  "y2026/anthropic/claude-opus-5.6": 4
+ },
+ "特征": {
+  "用词不重复": {
+   "真人": 0.86,
+   "AI": 0.89,
+   "δ均": 0.81,
+   "各家": {
+    "anthropic/claude-opus-5.6": 1.0,
+    "deepseek/deepseek-v4.1-flash-1214": 0.42,
+    "google/gemini-3.8-flash": 1.0,
+    "moonshotai/kimi-k3.2-flash": 0.83,
+    "openai/gpt-6.2-sol": 0.78
+   },
+   "分组": {
+    "语料:y2026": 0.66,
+    "问法:媒体稿": 0.41,
+    "问法:公众号": 0.56,
+    "问法:要自然": 1.0
+   },
+   "同向": true
+  },
+  "句长起伏": {
+   "真人": 0.62,
+   "AI": 0.49,
+   "δ均": -0.75,
+   "各家": {
+    "anthropic/claude-opus-5.6": -1.0,
+    "deepseek/deepseek-v4.1-flash-1214": -0.58,
+    "google/gemini-3.8-flash": -0.5,
+    "moonshotai/kimi-k3.2-flash": -0.67,
+    "openai/gpt-6.2-sol": -1.0
+   },
+   "分组": {
+    "语料:y2026": -0.64,
+    "问法:媒体稿": -0.76,
+    "问法:公众号": -0.44,
+    "问法:要自然": -0.71
+   },
+   "同向": true
+  },
+  "不是A而是B": {
+   "真人": 0.18,
+   "AI": 1.01,
+   "δ均": 0.68,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.0,
+    "deepseek/deepseek-v4.1-flash-1214": 0.71,
+    "google/gemini-3.8-flash": 1.0,
+    "moonshotai/kimi-k3.2-flash": 1.0,
+    "openai/gpt-6.2-sol": 0.67
+   },
+   "分组": {
+    "语料:y2026": 0.79,
+    "问法:媒体稿": 0.91,
+    "问法:公众号": 0.84,
+    "问法:要自然": 0.63
+   },
+   "同向": false
+  },
+  "段长起伏": {
+   "真人": 0.67,
+   "AI": 0.46,
+   "δ均": -0.68,
+   "各家": {
+    "anthropic/claude-opus-5.6": -0.5,
+    "deepseek/deepseek-v4.1-flash-1214": -0.67,
+    "google/gemini-3.8-flash": -0.38,
+    "moonshotai/kimi-k3.2-flash": -0.83,
+    "openai/gpt-6.2-sol": -1.0
+   },
+   "分组": {
+    "语料:y2026": -0.68,
+    "问法:媒体稿": -0.82,
+    "问法:公众号": -0.44,
+    "问法:要自然": -0.77
+   },
+   "同向": true
+  },
+  "英文词": {
+   "真人": 28.88,
+   "AI": 21.65,
+   "δ均": -0.66,
+   "各家": {
+    "anthropic/claude-opus-5.6": -1.0,
+    "deepseek/deepseek-v4.1-flash-1214": 0.25,
+    "google/gemini-3.8-flash": -0.62,
+    "moonshotai/kimi-k3.2-flash": -0.92,
+    "openai/gpt-6.2-sol": -1.0
+   },
+   "分组": {
+    "语料:y2026": -0.33,
+    "问法:媒体稿": -0.29,
+    "问法:公众号": -0.38,
+    "问法:要自然": -0.31
+   },
+   "同向": false
+  },
+  "段长": {
+   "真人": 52.4,
+   "AI": 85.65,
+   "δ均": 0.63,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.0,
+    "deepseek/deepseek-v4.1-flash-1214": 0.5,
+    "google/gemini-3.8-flash": 0.75,
+    "moonshotai/kimi-k3.2-flash": 0.92,
+    "openai/gpt-6.2-sol": 1.0
+   },
+   "分组": {
+    "语料:y2026": 0.66,
+    "问法:媒体稿": 0.94,
+    "问法:公众号": 0.12,
+    "问法:要自然": 0.89
+   },
+   "同向": false
+  },
+  "小标题": {
+   "真人": 0.38,
+   "AI": 1.74,
+   "δ均": 0.61,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.75,
+    "deepseek/deepseek-v4.1-flash-1214": 0.77,
+    "google/gemini-3.8-flash": 0.69,
+    "moonshotai/kimi-k3.2-flash": 0.04,
+    "openai/gpt-6.2-sol": 0.78
+   },
+   "分组": {
+    "语料:y2026": 0.58,
+    "问法:媒体稿": 0.5,
+    "问法:公众号": 0.69,
+    "问法:要自然": 0.57
+   },
+   "同向": true
+  },
+  "词_就": {
+   "真人": 5.92,
+   "AI": 3.64,
+   "δ均": -0.6,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.0,
+    "deepseek/deepseek-v4.1-flash-1214": -0.42,
+    "google/gemini-3.8-flash": -1.0,
+    "moonshotai/kimi-k3.2-flash": -0.58,
+    "openai/gpt-6.2-sol": -1.0
+   },
+   "分组": {
+    "语料:y2026": -0.58,
+    "问法:媒体稿": -0.76,
+    "问法:公众号": -0.62,
+    "问法:要自然": -0.37
+   },
+   "同向": false
+  },
+  "短句占比": {
+   "真人": 0.13,
+   "AI": 0.07,
+   "δ均": -0.54,
+   "各家": {
+    "anthropic/claude-opus-5.6": -0.5,
+    "deepseek/deepseek-v4.1-flash-1214": -0.17,
+    "google/gemini-3.8-flash": -0.81,
+    "moonshotai/kimi-k3.2-flash": -0.67,
+    "openai/gpt-6.2-sol": -0.56
+   },
+   "分组": {
+    "语料:y2026": -0.44,
+    "问法:媒体稿": -0.74,
+    "问法:公众号": -0.06,
+    "问法:要自然": -0.49
+   },
+   "同向": true
+  },
+  "词_但是不过": {
+   "真人": 0.85,
+   "AI": 0.27,
+   "δ均": -0.51,
+   "各家": {
+    "anthropic/claude-opus-5.6": -0.5,
+    "deepseek/deepseek-v4.1-flash-1214": -0.58,
+    "google/gemini-3.8-flash": -0.69,
+    "moonshotai/kimi-k3.2-flash": -0.54,
+    "openai/gpt-6.2-sol": -0.22
+   },
+   "分组": {
+    "语料:y2026": -0.55,
+    "问法:媒体稿": -0.47,
+    "问法:公众号": -0.78,
+    "问法:要自然": -0.43
+   },
+   "同向": true
+  },
+  "词_比较": {
+   "真人": 1.94,
+   "AI": 0.49,
+   "δ均": -0.51,
+   "各家": {
+    "anthropic/claude-opus-5.6": -0.75,
+    "deepseek/deepseek-v4.1-flash-1214": -0.6,
+    "google/gemini-3.8-flash": -0.56,
+    "moonshotai/kimi-k3.2-flash": -0.42,
+    "openai/gpt-6.2-sol": -0.22
+   },
+   "分组": {
+    "语料:y2026": -0.52,
+    "问法:媒体稿": -0.65,
+    "问法:公众号": -0.53,
+    "问法:要自然": -0.4
+   },
+   "同向": true
+  },
+  "宣告式冒号": {
+   "真人": 1.38,
+   "AI": 2.27,
+   "δ均": 0.49,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.5,
+    "deepseek/deepseek-v4.1-flash-1214": 0.67,
+    "google/gemini-3.8-flash": 0.0,
+    "moonshotai/kimi-k3.2-flash": 0.5,
+    "openai/gpt-6.2-sol": 0.78
+   },
+   "分组": {
+    "语料:y2026": 0.52,
+    "问法:媒体稿": 0.35,
+    "问法:公众号": 0.81,
+    "问法:要自然": 0.43
+   },
+   "同向": false
+  },
+  "词_其实": {
+   "真人": 0.73,
+   "AI": 0.22,
+   "δ均": -0.48,
+   "各家": {
+    "anthropic/claude-opus-5.6": -0.25,
+    "deepseek/deepseek-v4.1-flash-1214": -0.33,
+    "google/gemini-3.8-flash": -0.5,
+    "moonshotai/kimi-k3.2-flash": -0.67,
+    "openai/gpt-6.2-sol": -0.67
+   },
+   "分组": {
+    "语料:y2026": -0.47,
+    "问法:媒体稿": -0.65,
+    "问法:公众号": -0.56,
+    "问法:要自然": -0.2
+   },
+   "同向": true
+  },
+  "词_因为所以": {
+   "真人": 1.63,
+   "AI": 1.01,
+   "δ均": -0.46,
+   "各家": {
+    "anthropic/claude-opus-5.6": -0.5,
+    "deepseek/deepseek-v4.1-flash-1214": -0.35,
+    "google/gemini-3.8-flash": -0.88,
+    "moonshotai/kimi-k3.2-flash": -0.25,
+    "openai/gpt-6.2-sol": -0.33
+   },
+   "分组": {
+    "语料:y2026": -0.42,
+    "问法:媒体稿": -0.74,
+    "问法:公众号": -0.16,
+    "问法:要自然": -0.34
+   },
+   "同向": true
+  },
+  "小句长起伏": {
+   "真人": 0.56,
+   "AI": 0.51,
+   "δ均": -0.46,
+   "各家": {
+    "anthropic/claude-opus-5.6": -1.0,
+    "deepseek/deepseek-v4.1-flash-1214": 0.25,
+    "google/gemini-3.8-flash": 0.12,
+    "moonshotai/kimi-k3.2-flash": -0.67,
+    "openai/gpt-6.2-sol": -1.0
+   },
+   "分组": {
+    "语料:y2026": -0.15,
+    "问法:媒体稿": -0.29,
+    "问法:公众号": 0.0,
+    "问法:要自然": -0.14
+   },
+   "同向": false
+  },
+  "设问": {
+   "真人": 1.36,
+   "AI": 1.3,
+   "δ均": -0.45,
+   "各家": {
+    "anthropic/claude-opus-5.6": -1.0,
+    "deepseek/deepseek-v4.1-flash-1214": 0.0,
+    "google/gemini-3.8-flash": -0.44,
+    "moonshotai/kimi-k3.2-flash": -0.46,
+    "openai/gpt-6.2-sol": -0.33
+   },
+   "分组": {
+    "语料:y2026": -0.25,
+    "问法:媒体稿": -0.44,
+    "问法:公众号": -0.12,
+    "问法:要自然": -0.17
+   },
+   "同向": false
+  },
+  "破折号": {
+   "真人": 0.3,
+   "AI": 1.24,
+   "δ均": 0.44,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.0,
+    "deepseek/deepseek-v4.1-flash-1214": 0.92,
+    "google/gemini-3.8-flash": 0.75,
+    "moonshotai/kimi-k3.2-flash": 0.62,
+    "openai/gpt-6.2-sol": -0.11
+   },
+   "分组": {
+    "语料:y2026": 0.69,
+    "问法:媒体稿": 0.74,
+    "问法:公众号": 0.81,
+    "问法:要自然": 0.54
+   },
+   "同向": false
+  },
+  "引号强调": {
+   "真人": 1.29,
+   "AI": 3.81,
+   "δ均": 0.44,
+   "各家": {
+    "anthropic/claude-opus-5.6": -0.25,
+    "deepseek/deepseek-v4.1-flash-1214": 0.88,
+    "google/gemini-3.8-flash": 0.62,
+    "moonshotai/kimi-k3.2-flash": 0.83,
+    "openai/gpt-6.2-sol": 0.11
+   },
+   "分组": {
+    "语料:y2026": 0.71,
+    "问法:媒体稿": 0.76,
+    "问法:公众号": 0.88,
+    "问法:要自然": 0.51
+   },
+   "同向": false
+  },
+  "逗号": {
+   "真人": 50.7,
+   "AI": 49.26,
+   "δ均": -0.43,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.0,
+    "deepseek/deepseek-v4.1-flash-1214": -0.12,
+    "google/gemini-3.8-flash": -1.0,
+    "moonshotai/kimi-k3.2-flash": -0.25,
+    "openai/gpt-6.2-sol": -0.78
+   },
+   "分组": {
+    "语料:y2026": -0.35,
+    "问法:媒体稿": -0.65,
+    "问法:公众号": -0.25,
+    "问法:要自然": -0.14
+   },
+   "同向": false
+  },
+  "三连并列": {
+   "真人": 1.78,
+   "AI": 2.77,
+   "δ均": 0.42,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.5,
+    "deepseek/deepseek-v4.1-flash-1214": 0.62,
+    "google/gemini-3.8-flash": 0.44,
+    "moonshotai/kimi-k3.2-flash": 0.67,
+    "openai/gpt-6.2-sol": -0.11
+   },
+   "分组": {
+    "语料:y2026": 0.53,
+    "问法:媒体稿": 0.74,
+    "问法:公众号": 0.41,
+    "问法:要自然": 0.46
+   },
+   "同向": false
+  },
+  "词_进行": {
+   "真人": 1.82,
+   "AI": 1.16,
+   "δ均": -0.39,
+   "各家": {
+    "anthropic/claude-opus-5.6": -1.0,
+    "deepseek/deepseek-v4.1-flash-1214": -0.5,
+    "google/gemini-3.8-flash": 0.38,
+    "moonshotai/kimi-k3.2-flash": -0.38,
+    "openai/gpt-6.2-sol": -0.44
+   },
+   "分组": {
+    "语料:y2026": -0.35,
+    "问法:媒体稿": -0.24,
+    "问法:公众号": -0.28,
+    "问法:要自然": -0.51
+   },
+   "同向": false
+  },
+  "数字": {
+   "真人": 13.15,
+   "AI": 12.52,
+   "δ均": -0.39,
+   "各家": {
+    "anthropic/claude-opus-5.6": -0.5,
+    "deepseek/deepseek-v4.1-flash-1214": 0.52,
+    "google/gemini-3.8-flash": -0.62,
+    "moonshotai/kimi-k3.2-flash": -0.79,
+    "openai/gpt-6.2-sol": -0.56
+   },
+   "分组": {
+    "语料:y2026": -0.11,
+    "问法:媒体稿": -0.12,
+    "问法:公众号": 0.03,
+    "问法:要自然": -0.23
+   },
+   "同向": false
+  },
+  "词_我我们": {
+   "真人": 7.26,
+   "AI": 3.68,
+   "δ均": -0.36,
+   "各家": {
+    "anthropic/claude-opus-5.6": -0.25,
+    "deepseek/deepseek-v4.1-flash-1214": -0.27,
+    "google/gemini-3.8-flash": -0.38,
+    "moonshotai/kimi-k3.2-flash": -0.33,
+    "openai/gpt-6.2-sol": -0.56
+   },
+   "分组": {
+    "语料:y2026": -0.33,
+    "问法:媒体稿": -0.62,
+    "问法:公众号": -0.22,
+    "问法:要自然": -0.14
+   },
+   "同向": true
+  },
+  "词_目前": {
+   "真人": 1.41,
+   "AI": 0.8,
+   "δ均": -0.36,
+   "各家": {
+    "anthropic/claude-opus-5.6": -0.25,
+    "deepseek/deepseek-v4.1-flash-1214": -0.38,
+    "google/gemini-3.8-flash": -0.56,
+    "moonshotai/kimi-k3.2-flash": -0.17,
+    "openai/gpt-6.2-sol": -0.44
+   },
+   "分组": {
+    "语料:y2026": -0.36,
+    "问法:媒体稿": -0.41,
+    "问法:公众号": -0.41,
+    "问法:要自然": -0.26
+   },
+   "同向": true
+  },
+  "词_的": {
+   "真人": 43.05,
+   "AI": 37.0,
+   "δ均": -0.35,
+   "各家": {
+    "anthropic/claude-opus-5.6": -0.5,
+    "deepseek/deepseek-v4.1-flash-1214": -0.5,
+    "google/gemini-3.8-flash": 0.25,
+    "moonshotai/kimi-k3.2-flash": -0.67,
+    "openai/gpt-6.2-sol": -0.33
+   },
+   "分组": {
+    "语料:y2026": -0.41,
+    "问法:媒体稿": -0.29,
+    "问法:公众号": -0.75,
+    "问法:要自然": -0.2
+   },
+   "同向": false
+  },
+  "不仅还更": {
+   "真人": 0.12,
+   "AI": 0.32,
+   "δ均": 0.32,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.0,
+    "deepseek/deepseek-v4.1-flash-1214": 0.04,
+    "google/gemini-3.8-flash": 0.62,
+    "moonshotai/kimi-k3.2-flash": 0.38,
+    "openai/gpt-6.2-sol": 0.56
+   },
+   "分组": {
+    "语料:y2026": 0.26,
+    "问法:媒体稿": 0.47,
+    "问法:公众号": 0.09,
+    "问法:要自然": 0.2
+   },
+   "同向": false
+  },
+  "词_都": {
+   "真人": 3.04,
+   "AI": 2.25,
+   "δ均": -0.26,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.0,
+    "deepseek/deepseek-v4.1-flash-1214": -0.35,
+    "google/gemini-3.8-flash": -0.69,
+    "moonshotai/kimi-k3.2-flash": -0.17,
+    "openai/gpt-6.2-sol": -0.11
+   },
+   "分组": {
+    "语料:y2026": -0.33,
+    "问法:媒体稿": -0.38,
+    "问法:公众号": -0.34,
+    "问法:要自然": -0.26
+   },
+   "同向": false
+  },
+  "词_而": {
+   "真人": 2.85,
+   "AI": 3.26,
+   "δ均": 0.25,
+   "各家": {
+    "anthropic/claude-opus-5.6": -0.5,
+    "deepseek/deepseek-v4.1-flash-1214": 0.42,
+    "google/gemini-3.8-flash": 0.62,
+    "moonshotai/kimi-k3.2-flash": 0.83,
+    "openai/gpt-6.2-sol": -0.11
+   },
+   "分组": {
+    "语料:y2026": 0.47,
+    "问法:媒体稿": 0.71,
+    "问法:公众号": 0.62,
+    "问法:要自然": 0.09
+   },
+   "同向": false
+  },
+  "词_表示说": {
+   "真人": 3.09,
+   "AI": 3.64,
+   "δ均": 0.24,
+   "各家": {
+    "anthropic/claude-opus-5.6": 1.0,
+    "deepseek/deepseek-v4.1-flash-1214": 0.29,
+    "google/gemini-3.8-flash": -0.75,
+    "moonshotai/kimi-k3.2-flash": 0.33,
+    "openai/gpt-6.2-sol": 0.33
+   },
+   "分组": {
+    "语料:y2026": 0.17,
+    "问法:媒体稿": 0.06,
+    "问法:公众号": -0.06,
+    "问法:要自然": 0.49
+   },
+   "同向": false
+  },
+  "词_很": {
+   "真人": 2.75,
+   "AI": 2.21,
+   "δ均": -0.23,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.0,
+    "deepseek/deepseek-v4.1-flash-1214": -0.17,
+    "google/gemini-3.8-flash": -0.88,
+    "moonshotai/kimi-k3.2-flash": 0.21,
+    "openai/gpt-6.2-sol": -0.33
+   },
+   "分组": {
+    "语料:y2026": -0.2,
+    "问法:媒体稿": -0.82,
+    "问法:公众号": 0.0,
+    "问法:要自然": 0.23
+   },
+   "同向": false
+  },
+  "词_了": {
+   "真人": 10.24,
+   "AI": 8.49,
+   "δ均": -0.22,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.5,
+    "deepseek/deepseek-v4.1-flash-1214": -0.33,
+    "google/gemini-3.8-flash": -0.12,
+    "moonshotai/kimi-k3.2-flash": -0.58,
+    "openai/gpt-6.2-sol": -0.56
+   },
+   "分组": {
+    "语料:y2026": -0.35,
+    "问法:媒体稿": -0.59,
+    "问法:公众号": -0.44,
+    "问法:要自然": -0.03
+   },
+   "同向": false
+  },
+  "从A到B": {
+   "真人": 0.41,
+   "AI": 0.57,
+   "δ均": 0.21,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.5,
+    "deepseek/deepseek-v4.1-flash-1214": 0.31,
+    "google/gemini-3.8-flash": 0.0,
+    "moonshotai/kimi-k3.2-flash": 0.04,
+    "openai/gpt-6.2-sol": 0.22
+   },
+   "分组": {
+    "语料:y2026": 0.2,
+    "问法:媒体稿": 0.18,
+    "问法:公众号": 0.34,
+    "问法:要自然": 0.09
+   },
+   "同向": false
+  },
+  "这意味着": {
+   "真人": 0.07,
+   "AI": 0.16,
+   "δ均": 0.18,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.0,
+    "deepseek/deepseek-v4.1-flash-1214": 0.35,
+    "google/gemini-3.8-flash": 0.12,
+    "moonshotai/kimi-k3.2-flash": 0.21,
+    "openai/gpt-6.2-sol": 0.22
+   },
+   "分组": {
+    "语料:y2026": 0.26,
+    "问法:媒体稿": 0.44,
+    "问法:公众号": 0.22,
+    "问法:要自然": 0.11
+   },
+   "同向": false
+  },
+  "小句长": {
+   "真人": 12.16,
+   "AI": 11.61,
+   "δ均": 0.18,
+   "各家": {
+    "anthropic/claude-opus-5.6": -0.5,
+    "deepseek/deepseek-v4.1-flash-1214": -0.29,
+    "google/gemini-3.8-flash": 0.75,
+    "moonshotai/kimi-k3.2-flash": 0.17,
+    "openai/gpt-6.2-sol": 0.78
+   },
+   "分组": {
+    "语料:y2026": 0.07,
+    "问法:媒体稿": 0.12,
+    "问法:公众号": -0.06,
+    "问法:要自然": 0.14
+   },
+   "同向": false
+  },
+  "对冲词": {
+   "真人": 0.61,
+   "AI": 0.74,
+   "δ均": 0.12,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.25,
+    "deepseek/deepseek-v4.1-flash-1214": -0.23,
+    "google/gemini-3.8-flash": -0.31,
+    "moonshotai/kimi-k3.2-flash": 0.33,
+    "openai/gpt-6.2-sol": 0.56
+   },
+   "分组": {
+    "语料:y2026": -0.02,
+    "问法:媒体稿": 0.0,
+    "问法:公众号": -0.12,
+    "问法:要自然": 0.06
+   },
+   "同向": false
+  },
+  "正在": {
+   "真人": 0.33,
+   "AI": 0.44,
+   "δ均": 0.12,
+   "各家": {
+    "anthropic/claude-opus-5.6": -0.25,
+    "deepseek/deepseek-v4.1-flash-1214": 0.29,
+    "google/gemini-3.8-flash": 0.62,
+    "moonshotai/kimi-k3.2-flash": 0.29,
+    "openai/gpt-6.2-sol": -0.33
+   },
+   "分组": {
+    "语料:y2026": 0.27,
+    "问法:媒体稿": 0.5,
+    "问法:公众号": 0.22,
+    "问法:要自然": 0.09
+   },
+   "同向": false
+  },
+  "词_也": {
+   "真人": 4.94,
+   "AI": 4.32,
+   "δ均": -0.11,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.5,
+    "deepseek/deepseek-v4.1-flash-1214": -0.69,
+    "google/gemini-3.8-flash": -0.88,
+    "moonshotai/kimi-k3.2-flash": 0.17,
+    "openai/gpt-6.2-sol": 0.33
+   },
+   "分组": {
+    "语料:y2026": -0.38,
+    "问法:媒体稿": -0.38,
+    "问法:公众号": -0.5,
+    "问法:要自然": -0.26
+   },
+   "同向": false
+  },
+  "词_一个": {
+   "真人": 4.31,
+   "AI": 3.85,
+   "δ均": -0.1,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.5,
+    "deepseek/deepseek-v4.1-flash-1214": 0.0,
+    "google/gemini-3.8-flash": -0.38,
+    "moonshotai/kimi-k3.2-flash": -0.04,
+    "openai/gpt-6.2-sol": -0.56
+   },
+   "分组": {
+    "语料:y2026": -0.1,
+    "问法:媒体稿": -0.03,
+    "问法:公众号": -0.19,
+    "问法:要自然": -0.09
+   },
+   "同向": false
+  },
+  "背后": {
+   "真人": 0.09,
+   "AI": 0.14,
+   "δ均": 0.09,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.0,
+    "deepseek/deepseek-v4.1-flash-1214": 0.04,
+    "google/gemini-3.8-flash": 0.12,
+    "moonshotai/kimi-k3.2-flash": 0.17,
+    "openai/gpt-6.2-sol": 0.11
+   },
+   "分组": {
+    "语料:y2026": 0.09,
+    "问法:媒体稿": 0.24,
+    "问法:公众号": 0.06,
+    "问法:要自然": -0.03
+   },
+   "同向": false
+  },
+  "分号": {
+   "真人": 1.5,
+   "AI": 2.35,
+   "δ均": 0.06,
+   "各家": {
+    "anthropic/claude-opus-5.6": -0.5,
+    "deepseek/deepseek-v4.1-flash-1214": 0.15,
+    "google/gemini-3.8-flash": 0.25,
+    "moonshotai/kimi-k3.2-flash": 0.5,
+    "openai/gpt-6.2-sol": -0.11
+   },
+   "分组": {
+    "语料:y2026": 0.2,
+    "问法:媒体稿": 0.0,
+    "问法:公众号": 0.53,
+    "问法:要自然": 0.09
+   },
+   "同向": false
+  },
+  "在背景下": {
+   "真人": 0.13,
+   "AI": 0.13,
+   "δ均": 0.03,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.25,
+    "deepseek/deepseek-v4.1-flash-1214": -0.15,
+    "google/gemini-3.8-flash": 0.25,
+    "moonshotai/kimi-k3.2-flash": -0.08,
+    "openai/gpt-6.2-sol": -0.11
+   },
+   "分组": {
+    "语料:y2026": -0.05,
+    "问法:媒体稿": 0.09,
+    "问法:公众号": -0.12,
+    "问法:要自然": -0.11
+   },
+   "同向": false
+  },
+  "当字开头": {
+   "真人": 0.44,
+   "AI": 0.34,
+   "δ均": -0.02,
+   "各家": {
+    "anthropic/claude-opus-5.6": 0.0,
+    "deepseek/deepseek-v4.1-flash-1214": 0.0,
+    "google/gemini-3.8-flash": 0.5,
+    "moonshotai/kimi-k3.2-flash": -0.29,
+    "openai/gpt-6.2-sol": -0.33
+   },
+   "分组": {
+    "语料:y2026": -0.02,
+    "问法:媒体稿": 0.06,
+    "问法:公众号": -0.09,
+    "问法:要自然": -0.03
+   },
+   "同向": false
+  },
+  "真正的关键": {
+   "真人": 0.28,
+   "AI": 0.52,
+   "δ均": 0.01,
+   "各家": {
+    "anthropic/claude-opus-5.6": -0.25,
+    "deepseek/deepseek-v4.1-flash-1214": 0.4,
+    "google/gemini-3.8-flash": -0.19,
+    "moonshotai/kimi-k3.2-flash": 0.08,
+    "openai/gpt-6.2-sol": 0.0
+   },
+   "分组": {
+    "语料:y2026": 0.17,
+    "问法:媒体稿": 0.06,
+    "问法:公众号": 0.16,
+    "问法:要自然": 0.29
+   },
+   "同向": false
+  },
+  "词_被": {
+   "真人": 1.28,
+   "AI": 1.99,
+   "δ均": -0.01,
+   "各家": {
+    "anthropic/claude-opus-5.6": -1.0,
+    "deepseek/deepseek-v4.1-flash-1214": 0.38,
+    "google/gemini-3.8-flash": 0.25,
+    "moonshotai/kimi-k3.2-flash": 0.42,
+    "openai/gpt-6.2-sol": -0.11
+   },
+   "分组": {
+    "语料:y2026": 0.27,
+    "问法:媒体稿": 0.12,
+    "问法:公众号": 0.28,
+    "问法:要自然": 0.4
+   },
+   "同向": false
+  },
+  "句长": {
+   "真人": 35.14,
+   "AI": 32.52,
+   "δ均": 0.01,
+   "各家": {
+    "anthropic/claude-opus-5.6": -0.5,
+    "deepseek/deepseek-v4.1-flash-1214": -0.33,
+    "google/gemini-3.8-flash": 0.62,
+    "moonshotai/kimi-k3.2-flash": 0.17,
+    "openai/gpt-6.2-sol": 0.11
+   },
+   "分组": {
+    "语料:y2026": -0.03,
+    "问法:媒体稿": 0.06,
+    "问法:公众号": -0.25,
+    "问法:要自然": 0.09
+   },
+   "同向": false
+  },
+  "长句占比": {
+   "真人": 0.21,
+   "AI": 0.15,
+   "δ均": -0.01,
+   "各家": {
+    "anthropic/claude-opus-5.6": -0.5,
+    "deepseek/deepseek-v4.1-flash-1214": -0.48,
+    "google/gemini-3.8-flash": 0.88,
+    "moonshotai/kimi-k3.2-flash": 0.17,
+    "openai/gpt-6.2-sol": -0.11
+   },
+   "分组": {
+    "语料:y2026": -0.08,
+    "问法:媒体稿": 0.15,
+    "问法:公众号": -0.19,
+    "问法:要自然": -0.2
+   },
+   "同向": false
+  }
+ }
+}
