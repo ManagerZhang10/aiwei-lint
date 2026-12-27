@@ -1,5 +1,5 @@
 """抓网易号公开页面上的科技稿，只存本机。被拦一次就停。用法：python3 -I fetch_163.py <输出.jsonl> <最多几篇> <账号编号>..."""
-import html, json, re, sys, time, urllib.request, urllib.error
+import html, json, os, re, sys, time, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 UA = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'}
@@ -14,7 +14,7 @@ def get(u):
     except Exception: return ''
 U = []
 for p in ['https://tech.163.com/', 'https://digi.163.com/', 'https://tech.163.com/smart/'] + [f'https://www.163.com/dy/media/{t}.html' for t in acc]:
-    L = list(dict.fromkeys(re.findall(r'https?://www\.163\.com/(?:dy|tech|digi)/article/\w+\.html', get(p)))); print(p, len(L), flush=True); U += L[:60]
+    L = list(dict.fromkeys(re.findall(r'https?://www\.163\.com/(?:dy|tech|digi)/article/\w+\.html', get(p)))); print(p, len(L), flush=True); U += L[:int(os.environ.get("CAP", 60))]
 U = list(dict.fromkeys(U))[:want]
 def art(u):
     h = get(u)

@@ -53,10 +53,10 @@ def mine(groups, skip=None, top=300):
 def tri(x): return x['人']['text'], json.dumps(x.get('卡', ''), ensure_ascii=False), {m: v['text'] for m, v in x['AI'].items()}
 def load(args):
     """组名=真人池=成对目录 → {组: (池, 成对)}，出过题的真人稿不进池"""
-    o = {}
+    o = {}; f = Path(__file__).resolve().parent.parent / '_local/eval/不进训练.txt'; ban = set(f.read_text().splitlines()) if f.exists() else set()      # 评测集里的真人稿不许进训练
     for a in args:
         y, f, d = a.split('='); P = [json.loads(p.read_text()) for p in sorted(Path(d).glob('*.json'))]; P = [x for x in P if x['AI']]; ids = {x['人']['id'] for x in P}
-        o[y] = ([x for l in open(f) for x in [json.loads(l)] if x['id'] not in ids], P)
+        o[y] = ([x for l in open(f) for x in [json.loads(l)] if x['id'] not in ids and x['id'] not in ban], [x for x in P if x['人']['id'] not in ban])
     return o
 if __name__ == '__main__':
     G = load(sys.argv[2:]); K = mine({y: ([x['text'] for x in p], [tri(x) for x in P]) for y, (p, P) in G.items()})

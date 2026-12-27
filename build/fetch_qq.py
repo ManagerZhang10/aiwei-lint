@@ -28,7 +28,7 @@ def text(x):
     c = json.loads('"' + m[1] + '"') if m else (re.search(r'(?s)<div[^>]*(?:id="article-content"|class="[^"]*rich_media_content[^"]*")[^>]*>(.*?)</div>\s*(?:<div id="|<script)', h) or ['', ''])[1]
     c = re.sub(r'(?is)<(style|script)\b.*?</\1>', '', c)
     c = re.sub(r'(?i)</p>|<br\s*/?>|</h\d>|</div>', '\n', c); c = html.unescape(re.sub(r'<[^>]+>', '', c))
-    x['text'] = '\n'.join(s.strip() for s in c.splitlines() if s.strip() and not re.match(r'问AI ?·', s.strip()) and not re.search(r'\{[^}]*:[^}]*\}|^[.#@][\w-]+.*[{,]$', s)); time.sleep(.6); return x
+    x['text'] = '\n'.join(s.strip() for s in c.splitlines() if s.strip() and not re.match(r'问\s*AI\s*[·•]', s.strip()) and not re.search(r'\{[^}]*:[^}]*\}|^[.#@][\w-]+.*[{,]$', s)); time.sleep(.6); return x
 with ThreadPoolExecutor(4) as ex: L = {x['id']: x for r in ex.map(lst, CH) for x in r}
 print('列表', len(L), '来源', len({x['source'] for x in L.values()}), flush=True)
 with ThreadPoolExecutor(4) as ex: T = [x for x in ex.map(text, L.values()) if x]
