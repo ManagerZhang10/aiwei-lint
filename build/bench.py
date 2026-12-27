@@ -3,8 +3,8 @@ import json, sys
 from collections import defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
-R = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(R)); from aiwei import score
-def z(t): return score(t)[0]
+R = Path(__file__).resolve().parent.parent; sys.path[:0] = [str(R), str(R / 'build/hf')]; from aiwei import score; from rebuild import norm
+def z(t): return score(norm(t))[0]      # 真人稿和 AI 稿先统一排版，免得靠标题、空行这些格式占便宜
 def auc(p, n):
     a = sorted([(v, 1) for v in p] + [(v, 0) for v in n]); r = i = 0
     while i < len(a):

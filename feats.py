@@ -33,8 +33,9 @@ def clean(t):
     t = re.sub(r'(?s)\A---\n.*?\n---\n', '', t); t = re.sub(r'(?s)```.*?```|<!--.*?-->', '', t); t = re.sub(r'(?m)^\|.*$|!\[[^\]]*\]\([^)]*\)', '', t)
     t = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', t); return re.sub(r'(?<![\w/])[*_]{1,3}|[*_]{1,3}(?![\w/])|`', '', t).strip()
 def body(t):
-    """去掉标题行，剩正文段落。"""
-    return [p.strip() for p in t.splitlines() if han(p) >= 1 and not re.match(r'\s*#{1,6}\s', p)]
+    """去掉标题、图注这类没有句末标点的短行，剩正文段落。真人稿和 AI 稿的标题写法不一样，留着会变成认排版。"""
+    L = [p.strip() for p in t.splitlines() if han(p) >= 1 and not re.match(r'\s*#{1,6}\s', p)]; K = [p for p in L if len(p) > 30 or re.search(r'[。！？；：…”」），、,.!?;:]$', p)]
+    return K if sum(map(han, K)) >= .7 * sum(map(han, L)) else L      # 整篇都不打句号的，照原样留着
 def heads(t):
     return [p for p in t.splitlines() if re.match(r'\s*#{2,6}\s', p) or (4 <= han(p) <= 26 and not re.search(r'[。！？；，]\s*$', p) and re.match(r'\s*(?:[一二三四五六七八九十]+、|0?\d{1,2}[.、 ])', p))]
 def sents(P): return [s for p in P for s in re.split(r'(?<=[。！？!?])[”"」]?', p) if han(s) >= 2]

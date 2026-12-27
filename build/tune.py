@@ -7,8 +7,8 @@ from collections import defaultdict
 from pathlib import Path
 import numpy as np
 from sklearn.linear_model import LogisticRegression
-R = Path(__file__).resolve().parent.parent; sys.path[:0] = [str(R), str(R / 'build')]
-from feats import feats as _f, body, clean, han; from mine import GR, fill, pick; from bench import auc
+R = Path(__file__).resolve().parent.parent; sys.path[:0] = [str(R), str(R / 'build'), str(R / 'build/hf')]
+from feats import feats as _f, body, clean, han; from mine import GR, fill, pick; from bench import auc; from rebuild import norm
 FC = {}
 def feats(t):
     if t not in FC: FC[t] = _f(t)
@@ -22,7 +22,8 @@ def load(args):
     ban = set((R / '_local/eval/不进训练.txt').read_text().splitlines()); G = {}
     for a in args:
         y, f, d = a.split('='); P = [json.loads(p.read_text()) for q in d.split('+') for p in sorted(Path(q).glob('*.json'))]; P = [x for x in P if x['AI'] and x['人']['id'] not in ban]; ids = {x['人']['id'] for x in P}
-        G[y] = ([x for x in map(json.loads, open(f)) if x['id'] not in ids and x['id'] not in ban], P)
+        for x in P: x['人']['text'] = norm(x['人']['text']); [a.update(text=norm(a['text'])) for a in x['AI'].values()]      # 两边统一排版
+        G[y] = ([{**x, 'text': norm(x['text'])} for x in map(json.loads, open(f)) if x['id'] not in ids and x['id'] not in ban], P)
     return G
 def table(G):
     """展开成一行一篇：年份、题号、是不是 AI、模型、问法、正文"""

@@ -4,11 +4,11 @@ import glob, json, statistics as st, sys
 from collections import defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
-R = Path(__file__).resolve().parent.parent; sys.path[:0] = [str(R), str(R / 'build')]
-import aiwei; from bench import auc
+R = Path(__file__).resolve().parent.parent; sys.path[:0] = [str(R), str(R / 'build'), str(R / 'build/hf')]
+import aiwei; from bench import auc; from rebuild import norm
 def z(a):
     if a[0] != z.__dict__.get('p'): aiwei.D = json.loads(Path(a[0]).read_text()); aiwei.W[:] = [(x['词'], x['分']) for x in aiwei.D['词表']]; z.p = a[0]
-    return aiwei.score(a[1])[0]
+    return aiwei.score(norm(a[1]))[0]
 key = lambda t: ''.join(t.split())[:120]
 def main():
     seen = {key(json.loads(p.read_text())['人']['text']) for p in (R / '_local/pairs').glob('*/*.json')}      # 和训练稿正文相同的（同一篇被两处收录）不考
