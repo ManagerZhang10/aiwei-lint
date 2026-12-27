@@ -8,8 +8,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import roc_auc_score
 R = Path(__file__).resolve().parent.parent; sys.path[:0] = [str(R), str(R / 'build')]
 from feats import feats, clean, body, han; from mine import mine, load, tri
-USE = ['用词不重复', '小句长起伏', '句长起伏', '短句占比', '不是A而是B', '宣告式冒号', '分号', '破折号', '三连并列', '不仅还更', '这意味着', '真正的关键', '引号强调', '从A到B',
-       '词_我我们', '词_目前', '词_其实', '词_但是不过', '词_因为所以', '词_比较', '词_进行', '词_了', '词_就', '在背景下', '背后', '当字开头', '对冲词']
+USE = ['不是A而是B', '不仅还更', '这意味着', '真正的关键', '破折号', '分号', '背后', '词_而', '词_进行', '词_被', '句长起伏', '短句占比', '用词不重复']      # 由 pick_feats.py 只看训练数据挑出
 def words(K): return [(w, min(3.0, math.log(r))) for w, r, *_ in K]
 def lex(t, W):
     s = '\n'.join(body(clean(t))); n = max(1, han(s)) / 1000; return sum(v * min(3, s.count(w)) for w, v in W if w in s) / n
